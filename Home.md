@@ -1,1 +1,1 @@
-Welcome to the img_proc wiki!
+Welcome to the Image Processing Wiki Pages!
